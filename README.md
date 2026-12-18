@@ -6,7 +6,7 @@ It pairs with [HLS-Transcoder](https://github.com/benjorah/HLS-Transcoder), whic
 
 ## What it does
 
-HLS is the format most video sites use for streaming. The video is cut into short pieces at several qualities, and the player picks a quality to match the viewer's connection.
+HLS is the format most video sites use for streaming. The video is cut into short pieces at several qualities, and the player picks a quality to match the viewer's connection. This is called adaptive bitrate streaming.
 
 The browser's built-in video controls are replaced with custom ones:
 
